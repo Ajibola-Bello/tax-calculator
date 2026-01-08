@@ -1,0 +1,121 @@
+*{
+    box-sizing: border-box;
+
+
+}
+
+body{
+    background-color: white;
+    justify-items: center;
+
+}
+.container{
+    justify-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    width: 20em;
+    height: 30em;
+    margin-top: 5em;
+
+}
+form{
+    text-align: justify;
+    padding-top: 2em;
+
+}
+.tin{
+    width: 24em;
+    height: 3em;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    color: blACK;
+    font-weight: 700;
+    text-align: justify;
+    border: none;
+    padding: 10px;
+}
+button{
+     width: 24em;
+    height: 3em;
+    border-radius: 10px;
+    background-color: green;
+    box-shadow: 1px 3px 9px rgba(0,0,0,0.4) ;
+    color: white;
+    font-weight: 700;
+    text-align: center;
+    border: none;   
+}
+.password-wrapper {
+  position: relative;
+  width: 250px;
+}
+
+.password-wrapper input {
+
+    width: 24em;
+    height: 3em;
+    border-radius: 10px;
+    background-color: whitesmoke;
+    color: blACK;
+    font-weight: 700;
+    text-align: justify;
+    border: none;
+    padding: 10px;
+}
+
+.password-wrapper i {
+  position: absolute;
+  top: 50%;
+  left: 18em;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #555;
+}
+
+
+
+.input{
+    display: flex;
+    gap: 80px;
+}
+.input .in{
+    display: flex;
+}
+footer{
+    display: flex;
+    font-weight:700 ;
+    font-size: 14px;
+    gap: 36px;
+}
+ a{
+    text-decoration: none;
+}
+ a:hover{
+    text-decoration: underline;
+}
+
+@media (max-width:1240) {
+       body{
+        box-sizing: content-box;
+        font-weight: bolder;
+    } 
+}
+@media (max-width:900px) {
+    body{
+        box-sizing: content-box;
+        font-weight: bolder;
+    }
+}
+@media (max-width:600px) {
+    body{
+        box-sizing: content-box;
+        font-weight: bolder;
+    }
+}
+
+@media (max-width:320px) {
+    body{
+        box-sizing: content-box;
+        font-weight: bolder;
+    }
+}
